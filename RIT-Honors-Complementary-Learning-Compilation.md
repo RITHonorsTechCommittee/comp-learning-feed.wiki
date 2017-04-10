@@ -1,5 +1,5 @@
 ## What is Comp. Learning Compilation?
-<description>
+description goes here
 
 ## Project dependencies / requirements
 * nodejs <version>
